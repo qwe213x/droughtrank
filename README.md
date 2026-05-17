@@ -2,7 +2,7 @@
 
 This directory contains the single-file landing page for:
 
-https://zzcyy.github.io/droughtrank
+https://qwe213x.github.io/droughtrank
 
 Upload `index.html` to the root of a public GitHub repository named
 `droughtrank`, then enable GitHub Pages from the `main` branch root.
